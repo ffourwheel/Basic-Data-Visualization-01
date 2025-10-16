@@ -1,0 +1,201 @@
+game_id,name,platform,year,genre,publisher
+1,Wii Sports,PC,2013,Racing,Nintendo
+2,Super Mario Bros.,Switch,2022,Action,Nintendo
+3,Mario Kart Wii,3DS,2015,RPG,EA
+4,Wii Sports Resort,3DS,2017,Sports,Capcom
+5,Pokemon Red/Pokemon Blue,3DS,2006,RPG,Sony
+6,Tetris,Switch,2009,Racing,Ubisoft
+7,New Super Mario Bros.,Switch,2006,Sports,
+8,Wii Play,X360,2000,Shooter,EA
+9,New Super Mario Bros. Wii,PC,2022,RPG,Nintendo
+10,Duck Hunt,PS4,2020,Sports,EA
+11,Nintendogs,3DS,2018,RPG,Capcom
+12,Mario Kart DS,X360,2015,Sports,Capcom
+13,Pokemon Gold/Pokemon Silver,PS4,2018,Action,Sony
+14,Wii Fit,X360,2003,RPG,Sony
+15,Wii Fit Plus,Switch,2017,Shooter,Capcom
+16,Kinect Adventures!,3DS,2001,Shooter,Capcom
+17,Grand Theft Auto V,PS4,2000,Racing,Capcom
+18,Grand Theft Auto: San Andreas,PS4,2014,Sports,EA
+19,Super Mario World,PS4,2004,RPG,Capcom
+20,Brain Age: Train Your Brain in Minutes a Day,PS4,2019,Racing,Ubisoft
+21,Pokemon Diamond/Pokemon Pearl,PS4,2010,RPG,Nintendo
+22,Super Mario Land,X360,2009,Sports,Capcom
+23,Super Mario Bros. 3,3DS,2001,Shooter,Nintendo
+24,Grand Theft Auto V,Switch,2002,Action,
+25,Grand Theft Auto: Vice City,Switch,2022,Shooter,Nintendo
+26,Pokemon Ruby/Pokemon Sapphire,Switch,2022,Racing,EA
+27,Pokemon Black/Pokemon White,Switch,2011,Action,Ubisoft
+28,Brain Age 2: More Training in Minutes a Day,X360,2019,Racing,EA
+29,Gran Turismo 3: A-Spec,PC,2004,Sports,EA
+30,Call of Duty: Modern Warfare 3,3DS,2004,Action,Sony
+31,Pokémon Yellow: Special Pikachu Edition,PS4,2005,Racing,Capcom
+32,Call of Duty: Black Ops,PC,2008,Sports,Capcom
+33,Pokemon X/Pokemon Y,Switch,2001,Shooter,Ubisoft
+34,Call of Duty: Black Ops 3,PC,2020,Sports,Ubisoft
+35,Call of Duty: Black Ops II,3DS,2011,RPG,Capcom
+36,Call of Duty: Black Ops II,PS4,2002,Sports,Sony
+37,Call of Duty: Modern Warfare 2,PS4,2019,Sports,Capcom
+38,Call of Duty: Modern Warfare 3,3DS,2021,RPG,Sony
+39,Grand Theft Auto III,3DS,2011,Racing,Ubisoft
+40,Super Smash Bros. Brawl,Switch,2023,Racing,Nintendo
+41,Call of Duty: Black Ops,PS4,2016,Sports,Ubisoft
+42,Animal Crossing: Wild World,PC,2009,RPG,Ubisoft
+43,Mario Kart 7,X360,2023,RPG,EA
+44,Halo 3,X360,2013,Shooter,EA
+45,Grand Theft Auto V,3DS,2022,Racing,EA
+46,Pokemon HeartGold/Pokemon SoulSilver,Switch,2016,Action,EA
+47,Super Mario 64,X360,2017,Racing,Sony
+48,Gran Turismo 4,PS4,2018,Racing,Capcom
+49,Super Mario Galaxy,3DS,2016,Shooter,Nintendo
+50,Pokemon Omega Ruby/Pokemon Alpha Sapphire,PC,2013,Action,Ubisoft
+51,Super Mario Land 2: 6 Golden Coins,3DS,2008,Shooter,
+52,Grand Theft Auto IV,PC,2007,Action,Nintendo
+53,Gran Turismo,3DS,2001,Sports,Sony
+54,Super Mario 3D Land,3DS,2012,Action,Sony
+55,Gran Turismo 5,3DS,2024,Shooter,Ubisoft
+56,Call of Duty: Modern Warfare 2,PC,2006,Racing,
+57,Grand Theft Auto IV,PC,2050,Action,EA
+58,Super Mario All-Stars,3DS,2021,Action,Capcom
+59,Pokemon FireRed/Pokemon LeafGreen,X360,2021,RPG,Ubisoft
+60,Super Mario 64,Switch,2010,Racing,
+61,Just Dance 3,Switch,2013,Sports,Ubisoft
+62,Call of Duty: Ghosts,Switch,2003,Shooter,Nintendo
+63,Halo: Reach,PC,2012,Sports,Capcom
+64,Mario Kart 64,PC,2001,Racing,Capcom
+65,New Super Mario Bros. 2,X360,2022,Action,Sony
+66,Halo 4,Switch,2004,Action,Sony
+67,Final Fantasy VII,Switch,2010,Racing,Sony
+68,Call of Duty: Ghosts,3DS,2005,Action,Ubisoft
+69,Just Dance 2,PC,2017,Action,Capcom
+70,Gran Turismo 2,Switch,2020,Action,Ubisoft
+71,Call of Duty 4: Modern Warfare,X360,2009,Shooter,Nintendo
+72,Donkey Kong Country,X360,2003,Shooter,Sony
+73,Minecraft,Switch,2008,RPG,Ubisoft
+74,Animal Crossing: New Leaf,PC,2005,Sports,Ubisoft
+75,Mario Party DS,X360,2001,Racing,Nintendo
+76,The Elder Scrolls V: Skyrim,3DS,2016,Racing,EA
+77,Super Mario Kart,X360,2004,Racing,Capcom
+78,FIFA 16,PS4,2024,RPG,EA
+79,Wii Party,PS4,2005,Shooter,Sony
+80,Halo 2,PC,2011,RPG,Ubisoft
+81,Mario Party 8,Switch,2022,Racing,Nintendo
+82,Pokemon Black 2/Pokemon White 2,PC,2020,Sports,Nintendo
+83,FIFA Soccer 13,PC,2009,Action,Capcom
+84,The Sims 3,PC,2021,Shooter,EA
+85,GoldenEye 007,PC,2020,Shooter,Capcom
+86,Mario & Sonic at the Olympic Games,3DS,2024,RPG,Ubisoft
+87,Final Fantasy X,3DS,2005,Shooter,Capcom
+88,Final Fantasy VIII,X360,2007,Racing,Nintendo
+89,Pokémon Platinum Version,PS4,2001,Racing,Nintendo
+90,Pac-Man,PC,2011,RPG,Sony
+91,Grand Theft Auto: Liberty City Stories,X360,2012,Racing,Sony
+92,Super Mario Galaxy 2,PS4,2024,Sports,Ubisoft
+93,Star Wars Battlefront (2015),Switch,2020,RPG,EA
+94,Call of Duty: Advanced Warfare,3DS,2006,Sports,Capcom
+95,The Legend of Zelda: Ocarina of Time,PS4,2009,Action,Ubisoft
+96,Crash Bandicoot 2: Cortex Strikes Back,Switch,2012,Sports,Sony
+97,Super Mario Bros. 2,PS4,2016,Action,Capcom
+98,Super Smash Bros. for Wii U and 3DS,3DS,2020,Action,Sony
+99,Call of Duty: World at War,3DS,2013,Sports,Capcom
+100,Battlefield 3,X360,2001,RPG,EA
+101,The Legend of Zelda: Twilight Princess,PC,2021,Racing,Ubisoft
+102,Call of Duty: Black Ops 3,PS4,2010,Racing,Capcom
+103,Just Dance,PS4,2000,Action,Nintendo
+104,Battlefield 3,Switch,2018,Action,Nintendo
+105,Need for Speed Underground,3DS,2020,RPG,Capcom
+106,Tekken 3,PS4,2003,Shooter,Capcom
+107,Crash Bandicoot 3: Warped,3DS,2018,Sports,Capcom
+108,Super Smash Bros. Melee,PS4,2050,Action,Nintendo
+109,Mario Kart 8,X360,2010,Racing,Nintendo
+110,Fallout 4,PC,2007,RPG,Capcom
+111,Mario Kart: Double Dash!!,PS4,2010,Sports,Sony
+112,Just Dance 4,3DS,2003,RPG,Sony
+113,FIFA 14,X360,2016,Sports,EA
+114,Need for Speed Underground 2,PS4,2006,Sports,Ubisoft
+115,Medal of Honor: Frontline,Switch,2050,Action,Sony
+116,Uncharted 3: Drake's Deception,PC,2002,RPG,Nintendo
+117,Crash Bandicoot,PS4,2021,RPG,Sony
+118,Zumba Fitness,X360,2001,Racing,EA
+119,Gears of War 2,Switch,2022,Racing,EA
+120,Uncharted 2: Among Thieves,X360,2014,Action,Ubisoft
+121,Call of Duty 4: Modern Warfare,X360,2023,Action,Sony
+122,FIFA 12,Switch,2021,Shooter,Nintendo
+123,Big Brain Academy,X360,2021,Racing,Nintendo
+124,Red Dead Redemption,Switch,2004,Sports,Capcom
+125,FIFA 15,PS4,2023,RPG,Nintendo
+126,Donkey Kong Country Returns,Switch,2000,Action,Ubisoft
+127,The Elder Scrolls V: Skyrim,Switch,2003,RPG,Ubisoft
+128,The Legend of Zelda,PC,2014,RPG,Nintendo
+129,Assassin's Creed III,Switch,2019,Shooter,Nintendo
+130,Halo: Combat Evolved,Switch,2018,Racing,
+131,Pokémon Emerald Version,PS4,2002,Action,Nintendo
+132,Kingdom Hearts,PC,2019,RPG,Capcom
+133,Pokémon Crystal Version,3DS,2010,Action,Capcom
+134,Halo 3: ODST,PS4,2016,Sports,Nintendo
+135,Red Dead Redemption,PS4,2012,Shooter,EA
+136,Super Mario Sunshine,3DS,2010,Sports,EA
+137,Street Fighter II: The World Warrior,Switch,2001,Action,Capcom
+138,World of Warcraft,X360,2008,Action,Nintendo
+139,Driver,PC,2001,Racing,EA
+140,Kinect Sports,X360,2050,RPG,Nintendo
+141,Gears of War 3,3DS,2008,RPG,Nintendo
+142,Gears of War,PS4,2008,Sports,Nintendo
+143,Metal Gear Solid 2: Sons of Liberty,PS4,2007,Shooter,Sony
+144,Sonic the Hedgehog 2,PC,2016,RPG,
+145,Metal Gear Solid 4: Guns of the Patriots,PS4,2000,Racing,Sony
+146,Metal Gear Solid,PS4,2024,Sports,Capcom
+147,The Last of Us,PC,2010,Sports,EA
+148,Final Fantasy XII,PC,2007,Racing,EA
+149,LittleBigPlanet,3DS,2009,Shooter,EA
+150,Dragon Quest IX: Sentinels of the Starry Skies,PS4,2024,Racing,EA
+151,LEGO Star Wars: The Complete Saga,PS4,2006,Shooter,EA
+152,Resident Evil 2,3DS,2002,Racing,EA
+153,Tekken 2,Switch,2002,Racing,EA
+154,Cooking Mama,Switch,2017,Action,Capcom
+155,Destiny,Switch,2004,Sports,
+156,Tetris,3DS,2011,Racing,Ubisoft
+157,Assassin's Creed II,PS4,2011,Racing,Sony
+158,Super Smash Bros.,3DS,2018,RPG,Ubisoft
+159,Assassin's Creed,3DS,2005,Sports,Ubisoft
+160,Batman: Arkham City,Switch,2001,RPG,Nintendo
+161,Forza Motorsport 3,X360,2011,Sports,Nintendo
+162,Monster Hunter Freedom Unite,PS4,2018,RPG,Nintendo
+163,Super Mario Advance,Switch,2004,Racing,EA
+164,Mario Kart: Super Circuit,X360,2011,Racing,Capcom
+165,Super Mario World,X360,2016,Action,EA
+166,Pokemon Stadium,PC,2016,RPG,Capcom
+167,Call of Duty: World at War,PS4,2009,Shooter,
+168,Crash Bandicoot: The Wrath of Cortex,X360,2024,Action,Ubisoft
+169,Minecraft,Switch,2022,RPG,Ubisoft
+170,Final Fantasy XIII,PC,2016,RPG,Capcom
+171,Dr. Mario,PS4,2014,Action,Capcom
+172,Pokemon Pinball,3DS,2011,Racing,EA
+173,Assassin's Creed III,Switch,2015,RPG,EA
+174,Final Fantasy IX,X360,2023,Racing,Ubisoft
+175,Final Fantasy X-2,X360,2018,Action,Nintendo
+176,Donkey Kong 64,Switch,2007,Racing,Capcom
+177,Assassin's Creed II,X360,2020,Sports,EA
+178,Professor Layton and the Curious Village,PC,2016,Shooter,Ubisoft
+179,Tomb Raider II,PS4,2022,RPG,EA
+180,Madden NFL 2004,PC,2050,Shooter,Capcom
+181,Dragon Quest VIII: Journey of the Cursed King,X360,2021,Racing,Capcom
+182,Diablo III,3DS,2015,RPG,Sony
+183,Super Mario Bros. 3,PS4,2005,Racing,Nintendo
+184,New Super Mario Bros. U,PS4,2007,Sports,
+185,Super Mario Land 3: Wario Land,Switch,2024,Action,Ubisoft
+186,FIFA Soccer 13,Switch,2017,RPG,EA
+187,The Legend of Zelda: Phantom Hourglass,3DS,2024,Sports,Ubisoft
+188,Donkey Kong Country 2: Diddy's Kong Quest,PS4,2011,Sports,Capcom
+189,Tomodachi Life,3DS,2014,RPG,Sony
+190,Mario & Sonic at the Olympic Games,Switch,2008,Racing,Sony
+191,Medal of Honor: Rising Sun,Switch,2012,Sports,Sony
+192,Kirby's Dream Land,PS4,2014,Shooter,Ubisoft
+193,Fable III,PC,2009,Sports,Capcom
+194,Call of Duty: Advanced Warfare,X360,2015,Racing,EA
+195,Microsoft Flight Simulator,Switch,2006,Racing,EA
+196,Guitar Hero II,Switch,2016,Shooter,Ubisoft
+197,Resident Evil 5,PC,2022,Sports,Sony
+198,Grand Theft Auto V,PC,2020,Racing,Nintendo
+199,Grand Theft Auto: Vice City Stories,3DS,2021,RPG,Ubisoft
+200,FIFA Soccer 11,3DS,2006,Action,Ubisoft
